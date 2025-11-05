@@ -1,0 +1,4 @@
+../Core/Src/freertos.c:74:6:vApplicationIdleHook	1
+../Core/Src/freertos.c:95:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:137:6:AppTask_Main	1
+../Core/Src/freertos.c:151:5:__io_putchar	1
